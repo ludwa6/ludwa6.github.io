@@ -5,9 +5,46 @@
 		<link>https://ludwa6.github.io/</link>
 		<description>Reading and writing with your choice of open-standards tech. Written in Obsidian, published as Markdown and HTML.</description>
 		<language>en</language>
-		<lastBuildDate>Sun, 29 Nov 2026 12:53:27 GMT</lastBuildDate>
+		<lastBuildDate>Sun, 29 Nov 2026 13:41:45 GMT</lastBuildDate>
 		<generator>md-publish</generator>
 		<docs>https://cyber.harvard.edu/rss/rss.html</docs>
+		<cloud domain="rpc.rsscloud.io" port="5337" path="/pleaseNotify" registerProcedure="" protocol="http-post" />
+		<item>
+			<title>The virtue of Less Privilege</title>
+			<link>https://ludwa6.github.io/the-virtue-of-less-privilege.html</link>
+			<guid isPermaLink="true">https://ludwa6.github.io/the-virtue-of-less-privilege.html</guid>
+			<pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+			<description>&lt;p&gt;Great &lt;a href=&quot;https://www.youtube.com/watch?v=Bf_RDyWu-BY&quot;&gt;episode (#238) of Identerati Office Hours&lt;/a&gt; that poses the focus question: &quot;Have you considered &#x27;less&#x27; privilege?&quot;  Good one!  It got me reflecting hard on some bad practices of mine- e.g. overuse of the &#x27;sudo&#x27; command -but also served to remind me WHY it is important to follow the rather more ceremonious approach i am taking to code these days, vs the YOLO approach that characterised my initial forays into the world of vibe coding.  &lt;/p&gt;
+&lt;p&gt;This approach, as enforced by &lt;a href=&quot;https://github.com/judell/bram&quot;&gt;Bram&lt;/a&gt;- the harness that i now use to keep me and my AI agent(s) swimming in our own proper lanes -is quite nicely explained in this episode by Bram developer Jon Udell (who has &lt;a href=&quot;https://blog.jonudell.net/2026/07/23/agents-that-narrate-their-work-are-the-best-team-players/&quot;&gt;written well on this topic&lt;/a&gt; before). Key points i took away from it are as follows:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&quot;Understanding is a deliverable,&quot; says Jon, channelling the work of &lt;a href=&quot;https://www.margaretstorey.com/&quot;&gt;Peggy Storey&lt;/a&gt;. Don&#x27;t hand the work to a swarm of agents and stop following it, which he calls &quot;cognitive surrender&quot;.&lt;/li&gt;
+&lt;li&gt;100 times faster (i.e. &quot;Ridiculous Speed,&quot; in Spaceballs terms) ought to be enough for any mere mortal, while 1,000x (i.e. &quot;ludicrous speed&quot;) is beyond human understanding.&lt;/li&gt;
+&lt;li&gt;The Worklist is plain good practice: break the work into tasks, agree what each one should do, and agree how you&#x27;ll check it was done.&lt;/li&gt;
+&lt;li&gt;Control comes in three layers:&lt;br&gt;
+    a. written guidance for the agent, which agents follow unevenly;&lt;br&gt;
+    b. hard checks built into the tool;&lt;br&gt;
+    c. agents having their own identity, tied to a responsible person.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://blog.jonudell.net/2026/07/08/dont-infer-behavior-from-code-observe-it-in-logs/&quot;&gt;Agents write detailed logs and other agents read them&lt;/a&gt;. Whatever slips through gets new logging, so it&#x27;s caught next time.&lt;/li&gt;
+&lt;li&gt;Within these reasonable bounds, observe the principle of parsimony, and prune away the superfluous when no longer useful.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Note to self: Looking back through my recent record of commits (as channelled through &lt;a href=&quot;https://github.com/judell/bram&quot;&gt;Bram&lt;/a&gt;), i&#x27;m following this guidance pretty well overall... Yet it is that last point that i need to apply with a bit more diligence!&lt;/p&gt;</description>
+			<source:markdown>Great [episode (#238) of Identerati Office Hours](https://www.youtube.com/watch?v=Bf_RDyWu-BY) that poses the focus question: "Have you considered 'less' privilege?"  Good one!  It got me reflecting hard on some bad practices of mine- e.g. overuse of the 'sudo' command -but also served to remind me WHY it is important to follow the rather more ceremonious approach i am taking to code these days, vs the YOLO approach that characterised my initial forays into the world of vibe coding.  
+
+This approach, as enforced by [Bram](https://github.com/judell/bram)- the harness that i now use to keep me and my AI agent(s) swimming in our own proper lanes -is quite nicely explained in this episode by Bram developer Jon Udell (who has [written well on this topic](https://blog.jonudell.net/2026/07/23/agents-that-narrate-their-work-are-the-best-team-players/) before). Key points i took away from it are as follows:
+
+- "Understanding is a deliverable," says Jon, channelling the work of [Peggy Storey](https://www.margaretstorey.com/). Don't hand the work to a swarm of agents and stop following it, which he calls "cognitive surrender".
+- 100 times faster (i.e. "Ridiculous Speed," in Spaceballs terms) ought to be enough for any mere mortal, while 1,000x (i.e. "ludicrous speed") is beyond human understanding.
+- The Worklist is plain good practice: break the work into tasks, agree what each one should do, and agree how you'll check it was done.
+- Control comes in three layers:  
+    a. written guidance for the agent, which agents follow unevenly;  
+    b. hard checks built into the tool;  
+    c. agents having their own identity, tied to a responsible person.
+- [Agents write detailed logs and other agents read them](https://blog.jonudell.net/2026/07/08/dont-infer-behavior-from-code-observe-it-in-logs/). Whatever slips through gets new logging, so it's caught next time.
+- Within these reasonable bounds, observe the principle of parsimony, and prune away the superfluous when no longer useful.
+
+Note to self: Looking back through my recent record of commits (as channelled through [Bram](https://github.com/judell/bram)), i'm following this guidance pretty well overall... Yet it is that last point that i need to apply with a bit more diligence!
+</source:markdown>
+			</item>
 		<item>
 			<title>Joining the Web of Markdown</title>
 			<link>https://ludwa6.github.io/joining-the-web-of-markdown.html</link>

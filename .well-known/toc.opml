@@ -2,7 +2,7 @@
 <opml version="2.0">
 	<head>
 		<title>Walt Ludwick</title>
-		<dateModified>Sun, 29 Nov 2026 12:53:27 GMT</dateModified>
+		<dateModified>Sun, 29 Nov 2026 13:41:45 GMT</dateModified>
 		</head>
 	<body>
 		<outline text="Home" type="link" url="https://ludwa6.github.io/index.md" />
@@ -10,5 +10,6 @@
 		<outline text="Practical Groupware for Good Governance" type="link" url="https://ludwa6.github.io/practical-groupware-for-good-governance.md" />
 		<outline text="This site now Fediverse-enabled" type="link" url="https://ludwa6.github.io/this-site-now-fediverse-enabled.md" />
 		<outline text="Joining the Web of Markdown" type="link" url="https://ludwa6.github.io/joining-the-web-of-markdown.md" />
+		<outline text="The virtue of Less Privilege" type="link" url="https://ludwa6.github.io/the-virtue-of-less-privilege.md" />
 		</body>
 	</opml>
