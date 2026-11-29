@@ -2,6 +2,10 @@
 title: "A different sort of web"
 author: "Walt Ludwick"
 description: "Reading and writing with your choice of open-standards tech. Written in Obsidian, published as Markdown and HTML."
+feeds:
+  - url: "https://ludwa6.github.io/rss.xml"
+    title: "Walt Ludwick"
+    type: application/rss+xml
 ---
 # A different sort of web
 
@@ -9,6 +13,7 @@ This is a test of the dual-mode (MarkdownWeb :: WorldWideWeb) publishing system;
 
 ## Posts
 
+* 2026-11-29: [Joining the Web of Markdown](joining-the-web-of-markdown.md)
 * 2026-11-21: [This site now Fediverse-enabled](this-site-now-fediverse-enabled.md)
 * 2026-09-10: [Practical Groupware for Good Governance](practical-groupware-for-good-governance.md)
 * 2026-07-02: [GitHub for Today's Hybrid Teams](github-for-today-s-hybrid-teams.md)
