@@ -4,7 +4,7 @@ author: "Walt Ludwick"
 pubDate: "Sun, 29 Nov 2026 12:00:00 GMT"
 description: "Dave Winer and Andrew Shell posted this weekend about feeds and the Web of Markdown; my little site turns out to fit both."
 urlPrev: "https://ludwa6.github.io/this-site-now-fediverse-enabled.md"
-urlNext: "https://ludwa6.github.io/the-virtue-of-less-privilege.md"
+urlNext: "https://ludwa6.github.io/macom-linux-learning-bench.md"
 feeds:
   - url: "https://ludwa6.github.io/rss.xml"
     title: "Walt Ludwick"

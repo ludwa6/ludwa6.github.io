@@ -5,7 +5,7 @@
 		<link>https://ludwa6.github.io/</link>
 		<description>Reading and writing with your choice of open-standards tech. Written in Obsidian, published as Markdown and HTML.</description>
 		<language>en</language>
-		<lastBuildDate>Sun, 29 Nov 2026 13:41:45 GMT</lastBuildDate>
+		<lastBuildDate>Sun, 29 Nov 2026 15:57:54 GMT</lastBuildDate>
 		<generator>md-publish</generator>
 		<docs>https://cyber.harvard.edu/rss/rss.html</docs>
 		<cloud domain="rpc.rsscloud.io" port="5337" path="/pleaseNotify" registerProcedure="" protocol="http-post" />
@@ -43,6 +43,40 @@ This approach, as enforced by [Bram](https://github.com/judell/bram)- the harnes
 - Within these reasonable bounds, observe the principle of parsimony, and prune away the superfluous when no longer useful.
 
 Note to self: Looking back through my recent record of commits (as channelled through [Bram](https://github.com/judell/bram)), i'm following this guidance pretty well overall... Yet it is that last point that i need to apply with a bit more diligence!
+</source:markdown>
+			</item>
+		<item>
+			<title>MacOm — an Old MacBook Reborn as a Linux Learning Bench</title>
+			<link>https://ludwa6.github.io/macom-linux-learning-bench.html</link>
+			<guid isPermaLink="true">https://ludwa6.github.io/macom-linux-learning-bench.html</guid>
+			<pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+			<description>&lt;p&gt;&lt;img alt=&quot;A 2018 MacBook Pro with a Portuguese keyboard, on a wooden windowsill desk, its screen showing Omarchy&#x27;s app launcher over a purple sunset wallpaper.&quot; src=&quot;https://ludwa6.github.io/images/macom-2026-11-29.jpg&quot;&gt;&lt;/p&gt;
+&lt;p&gt;My retired laptop, a 2018 MacBook Pro, has a new life. I wiped macOS off it and installed &lt;a href=&quot;https://omarchy.org/&quot;&gt;Omarchy&lt;/a&gt;, DHH&#x27;s opinionated take on Arch Linux. Now it&#x27;s &quot;MacOm&quot;: not a work machine, but a bench for learning with &quot;Beginner&#x27;s Mind&quot; my way around the world of Linux, and all the amazing FOSS (Free &amp;amp; Open Source Software) products that one can run with it.&lt;/p&gt;
+&lt;p&gt;The rule on this bench: &lt;strong&gt;every change is a tested script.&lt;/strong&gt; Wi-Fi firmware, keyboard, dictation, remote access, apps: each one lives in a numbered folder in a private GitHub repo, with a line in a change log. If i wreck the machine (and i will -count on it!), one command puts it all back. Nearly fifty changes logged so far.&lt;/p&gt;
+&lt;p&gt;A few things it took:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;An Apple keyboard that behaves.&lt;/strong&gt; Omarchy&#x27;s picker has no Mac variants, so Portuguese came out as PC Portuguese. I fixed it locally and &lt;a href=&quot;https://github.com/omacom/omarchy/discussions/19410&quot;&gt;suggested a fix upstream&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hands and eyes.&lt;/strong&gt; Offline dictation with &lt;a href=&quot;https://voxtype.io/&quot;&gt;Voxtype&lt;/a&gt; and bigger text, because RSI and tired eyes are real.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Remote care.&lt;/strong&gt; &lt;a href=&quot;https://tailscale.com/&quot;&gt;Tailscale&lt;/a&gt; lets my AI assistant on my main machine look after this one, read-mostly, through a separate account.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;An agent in its own lane.&lt;/strong&gt; &lt;a href=&quot;https://antigravity.google/&quot;&gt;Antigravity&lt;/a&gt; is the agent here, and &lt;a href=&quot;https://github.com/judell/bram&quot;&gt;Bram&lt;/a&gt; gates its work: nothing gets changed or committed without my say-so. MacOm also turned out to be a good Linux test bed for Bram. Testing release 0.9.1 for &lt;a href=&quot;https://social.coop/@judell&quot;&gt;@judell@social.coop&lt;/a&gt; turned up &lt;a href=&quot;https://github.com/judell/bram/issues/513&quot;&gt;an Omarchy wrinkle&lt;/a&gt; worth knowing about.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A browser for the Markdown web.&lt;/strong&gt; &lt;a href=&quot;https://github.com/scripting/bonBon&quot;&gt;BonBon&lt;/a&gt;, so i can read this site the way it&#x27;s written.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;So: Why bother&lt;/strong&gt;, you ask? Because the best way to learn a new stack is on a machine where breaking things is cheap, my AI(s) and i can iterate and learn faster together -sharing lessons learned &amp;amp; code as much as possible with our FOSS co-collaborators.   Being so long accustomed to having no voice in the code that i run, this is a most empowering experience!&lt;/p&gt;</description>
+			<source:markdown>![A 2018 MacBook Pro with a Portuguese keyboard, on a wooden windowsill desk, its screen showing Omarchy's app launcher over a purple sunset wallpaper.](images/macom-2026-11-29.jpg)
+
+My retired laptop, a 2018 MacBook Pro, has a new life. I wiped macOS off it and installed [Omarchy](https://omarchy.org/), DHH's opinionated take on Arch Linux. Now it's "MacOm": not a work machine, but a bench for learning with "Beginner's Mind" my way around the world of Linux, and all the amazing FOSS (Free &amp; Open Source Software) products that one can run with it.
+
+The rule on this bench: **every change is a tested script.** Wi-Fi firmware, keyboard, dictation, remote access, apps: each one lives in a numbered folder in a private GitHub repo, with a line in a change log. If i wreck the machine (and i will -count on it!), one command puts it all back. Nearly fifty changes logged so far.
+
+A few things it took:
+
+- **An Apple keyboard that behaves.** Omarchy's picker has no Mac variants, so Portuguese came out as PC Portuguese. I fixed it locally and [suggested a fix upstream](https://github.com/omacom/omarchy/discussions/19410).
+- **Hands and eyes.** Offline dictation with [Voxtype](https://voxtype.io/) and bigger text, because RSI and tired eyes are real.
+- **Remote care.** [Tailscale](https://tailscale.com/) lets my AI assistant on my main machine look after this one, read-mostly, through a separate account.
+- **An agent in its own lane.** [Antigravity](https://antigravity.google/) is the agent here, and [Bram](https://github.com/judell/bram) gates its work: nothing gets changed or committed without my say-so. MacOm also turned out to be a good Linux test bed for Bram. Testing release 0.9.1 for [@judell@social.coop](https://social.coop/@judell) turned up [an Omarchy wrinkle](https://github.com/judell/bram/issues/513) worth knowing about.
+- **A browser for the Markdown web.** [BonBon](https://github.com/scripting/bonBon), so i can read this site the way it's written.
+
+**So: Why bother**, you ask? Because the best way to learn a new stack is on a machine where breaking things is cheap, my AI(s) and i can iterate and learn faster together -sharing lessons learned &amp; code as much as possible with our FOSS co-collaborators.   Being so long accustomed to having no voice in the code that i run, this is a most empowering experience!
 </source:markdown>
 			</item>
 		<item>

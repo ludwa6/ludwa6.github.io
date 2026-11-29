@@ -14,6 +14,7 @@ This is a test of the dual-mode (MarkdownWeb :: WorldWideWeb) publishing system;
 ## Posts
 
 * 2026-11-29: [The virtue of Less Privilege](the-virtue-of-less-privilege.md)
+* 2026-11-29: [MacOm — an Old MacBook Reborn as a Linux Learning Bench](macom-linux-learning-bench.md)
 * 2026-11-29: [Joining the Web of Markdown](joining-the-web-of-markdown.md)
 * 2026-11-21: [This site now Fediverse-enabled](this-site-now-fediverse-enabled.md)
 * 2026-09-10: [Practical Groupware for Good Governance](practical-groupware-for-good-governance.md)
