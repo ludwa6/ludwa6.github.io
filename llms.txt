@@ -5,6 +5,7 @@
 ## Pages
 
 - [Home](https://ludwa6.github.io/index.md)
+- [No Pain, No Brain](https://ludwa6.github.io/no-pain-no-brain.md): The struggle we're so keen to automate away is the very thing that makes us grow: Michael Feathers on re-skilling in the age of AI.
 - [The virtue of Less Privilege](https://ludwa6.github.io/the-virtue-of-less-privilege.md): Jon Udell on Identerati Office Hours: why less privilege, and why Bram's slower, more ceremonious way of working beats YOLO vibe-coding.
 - [MacOm — an Old MacBook Reborn as a Linux Learning Bench](https://ludwa6.github.io/macom-linux-learning-bench.md): My retired 2018 MacBook Pro, wiped and reborn as MacOm: Omarchy Linux, a multi-agentic collaboration, with every change kept as a script.
 - [Joining the Web of Markdown](https://ludwa6.github.io/joining-the-web-of-markdown.md): Dave Winer and Andrew Shell posted this weekend about feeds and the Web of Markdown; my little site turns out to fit both.

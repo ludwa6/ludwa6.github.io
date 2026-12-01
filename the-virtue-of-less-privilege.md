@@ -4,6 +4,7 @@ author: "Walt Ludwick"
 pubDate: "Sun, 29 Nov 2026 12:00:00 GMT"
 description: "Jon Udell on Identerati Office Hours: why less privilege, and why Bram's slower, more ceremonious way of working beats YOLO vibe-coding."
 urlPrev: "https://ludwa6.github.io/macom-linux-learning-bench.md"
+urlNext: "https://ludwa6.github.io/no-pain-no-brain.md"
 feeds:
   - url: "https://ludwa6.github.io/rss.xml"
     title: "Walt Ludwick"

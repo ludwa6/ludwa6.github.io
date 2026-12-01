@@ -5,10 +5,48 @@
 		<link>https://ludwa6.github.io/</link>
 		<description>Reading and writing with your choice of open-standards tech. Written in Obsidian, published as Markdown and HTML.</description>
 		<language>en</language>
-		<lastBuildDate>Sun, 29 Nov 2026 15:57:54 GMT</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 14:10:09 GMT</lastBuildDate>
 		<generator>md-publish</generator>
 		<docs>https://cyber.harvard.edu/rss/rss.html</docs>
 		<cloud domain="rpc.rsscloud.io" port="5337" path="/pleaseNotify" registerProcedure="" protocol="http-post" />
+		<item>
+			<title>No Pain, No Brain</title>
+			<link>https://ludwa6.github.io/no-pain-no-brain.html</link>
+			<guid isPermaLink="true">https://ludwa6.github.io/no-pain-no-brain.html</guid>
+			<pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+			<description>&lt;p&gt;&lt;em&gt;The struggle we&#x27;re so keen to automate away is the very thing that makes us grow&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Over lunch today i watched a keynote that really resonates: &lt;a href=&quot;https://www.youtube.com/watch?v=MuJ4iDO9v7w&quot;&gt;Re-Skilling rather than De-Skilling&lt;/a&gt;, by Michael Feathers at DDD Europe 2026. As the machine gets better at doing the thing, he asks, do we get worse at it?&lt;/p&gt;
+&lt;p&gt;Not necessarily, sez he. Skill is physical, and like a muscle it grows in response to stress (then rest- equally important!) and wastes away without it. So the effort is not a cost of learning, to be optimised away: &quot;The struggle of trying and being wrong, this is the learning.&quot; To keep in shape, he suggests some simple practices:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Attempt before you ask.&lt;/strong&gt; Spend 10 minutes on your own answer, then compare. What did you miss? What did the AI miss?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Get quizzed.&lt;/strong&gt; Have the AI test you on what it just made, before you commit it. (His self-confessed terrible thought: no pass, no merge. I kinda like it!)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tell another person.&lt;/strong&gt; Nothing shows up the holes in your understanding like explaining it to someone.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Choose what to let go.&lt;/strong&gt; Nobody misses long division. Just make it a choice, not an accident.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In other words, the useful kind of friction. John Hagel and John Seely Brown called it &lt;a href=&quot;https://store.hbr.org/product/productive-friction-how-difficult-business-partnerships-can-accelerate-innovation/R0502D&quot;&gt;productive friction&lt;/a&gt; back in 2005 (they were talking about business partners, but it fits). In the realm of software: Jon Udell, who takes de-skilling as a real concern &lt;a href=&quot;https://blog.jonudell.net/2026/03/12/how-llms-make-git-and-github-easy-to-use-and-learn/&quot;&gt;but not a foregone conclusion&lt;/a&gt;, builds it right into &lt;a href=&quot;https://github.com/judell/bram&quot;&gt;Bram&lt;/a&gt;, as &lt;a href=&quot;https://blog.jonudell.net/2026/06/17/vibe-coding-as-a-team-sport/&quot;&gt;just enough ceremony&lt;/a&gt; for the task at hand. And then there&#x27;s that idea of his (channelling &lt;a href=&quot;https://www.margaretstorey.com/&quot;&gt;Peggy Storey&lt;/a&gt;) that i noted in &lt;a href=&quot;https://ludwa6.github.io/the-virtue-of-less-privilege.html&quot;&gt;The virtue of Less Privilege&lt;/a&gt;: Understanding as a Deliverable. Feathers&#x27; quiz is one way to check it got delivered!&lt;/p&gt;
+&lt;p&gt;It also rings a bell from a quite different part of my life. In the Holacracy practice we&#x27;re working with on the farm (H&#x27;y chez nous = a system for GoodGovernance, essentially) a &lt;em&gt;tension&lt;/em&gt; is not a problem to be smoothed over; it&#x27;s the felt gap between where we are and where our purpose says we could be. That gap is what drives an organisation to adapt. Stop feeling it, and the adapting stops. Feathers, borrowing from Nassim Taleb, says much the same of people: what is antifragile &lt;em&gt;needs&lt;/em&gt; a bit of stress to grow.&lt;/p&gt;
+&lt;p&gt;So maybe the question to ask of any new tool isn&#x27;t &quot;How much effort does this save me?&quot; but rather &quot;&lt;em&gt;Which&lt;/em&gt; effort, &lt;em&gt;What&lt;/em&gt; skill does it train, and &lt;em&gt;Am i OK with that loss of fuction?&lt;/em&gt;&quot;&lt;/p&gt;
+&lt;p&gt;(Hat tip to David Rock and Mary Slaughter, whose &lt;a href=&quot;https://www.fastcompany.com/40560075/no-pain-no-brain-gain-why-learning-demands-a-little-discomfort&quot;&gt;No Pain, No Brain Gain&lt;/a&gt; turned up when i checked whether this title was taken. Close!)&lt;/p&gt;</description>
+			<source:markdown>*The struggle we're so keen to automate away is the very thing that makes us grow*
+
+Over lunch today i watched a keynote that really resonates: [Re-Skilling rather than De-Skilling](https://www.youtube.com/watch?v=MuJ4iDO9v7w), by Michael Feathers at DDD Europe 2026. As the machine gets better at doing the thing, he asks, do we get worse at it?
+
+Not necessarily, sez he. Skill is physical, and like a muscle it grows in response to stress (then rest- equally important!) and wastes away without it. So the effort is not a cost of learning, to be optimised away: "The struggle of trying and being wrong, this is the learning." To keep in shape, he suggests some simple practices:
+
+- **Attempt before you ask.** Spend 10 minutes on your own answer, then compare. What did you miss? What did the AI miss?
+- **Get quizzed.** Have the AI test you on what it just made, before you commit it. (His self-confessed terrible thought: no pass, no merge. I kinda like it!)
+- **Tell another person.** Nothing shows up the holes in your understanding like explaining it to someone.
+- **Choose what to let go.** Nobody misses long division. Just make it a choice, not an accident.
+
+In other words, the useful kind of friction. John Hagel and John Seely Brown called it [productive friction](https://store.hbr.org/product/productive-friction-how-difficult-business-partnerships-can-accelerate-innovation/R0502D) back in 2005 (they were talking about business partners, but it fits). In the realm of software: Jon Udell, who takes de-skilling as a real concern [but not a foregone conclusion](https://blog.jonudell.net/2026/03/12/how-llms-make-git-and-github-easy-to-use-and-learn/), builds it right into [Bram](https://github.com/judell/bram), as [just enough ceremony](https://blog.jonudell.net/2026/06/17/vibe-coding-as-a-team-sport/) for the task at hand. And then there's that idea of his (channelling [Peggy Storey](https://www.margaretstorey.com/)) that i noted in [The virtue of Less Privilege](the-virtue-of-less-privilege.md): Understanding as a Deliverable. Feathers' quiz is one way to check it got delivered!
+
+It also rings a bell from a quite different part of my life. In the Holacracy practice we're working with on the farm (H'y chez nous = a system for GoodGovernance, essentially) a *tension* is not a problem to be smoothed over; it's the felt gap between where we are and where our purpose says we could be. That gap is what drives an organisation to adapt. Stop feeling it, and the adapting stops. Feathers, borrowing from Nassim Taleb, says much the same of people: what is antifragile *needs* a bit of stress to grow.
+
+So maybe the question to ask of any new tool isn't "How much effort does this save me?" but rather "*Which* effort, *What* skill does it train, and *Am i OK with that loss of fuction?*"
+
+(Hat tip to David Rock and Mary Slaughter, whose [No Pain, No Brain Gain](https://www.fastcompany.com/40560075/no-pain-no-brain-gain-why-learning-demands-a-little-discomfort) turned up when i checked whether this title was taken. Close!)
+</source:markdown>
+			</item>
 		<item>
 			<title>The virtue of Less Privilege</title>
 			<link>https://ludwa6.github.io/the-virtue-of-less-privilege.html</link>
