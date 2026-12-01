@@ -26,6 +26,6 @@ In other words, the useful kind of friction. John Hagel and John Seely Brown cal
 
 It also rings a bell from a quite different part of my life. In the Holacracy practice we're working with on the farm (H'y chez nous = a system for GoodGovernance, essentially) a *tension* is not a problem to be smoothed over; it's the felt gap between where we are and where our purpose says we could be. That gap is what drives an organisation to adapt. Stop feeling it, and the adapting stops. Feathers, borrowing from Nassim Taleb, says much the same of people: what is antifragile *needs* a bit of stress to grow.
 
-So maybe the question to ask of any new tool isn't "How much effort does this save me?" but rather "*Which* effort, *What* skill does it train, and *Am i OK with that loss of fuction?*"
+So maybe the question to ask of any new tool isn't "How much effort does this save me?" but rather "*Which* effort, *What* skill does it train, and *Am i OK with that loss of function?*"
 
 (Hat tip to David Rock and Mary Slaughter, whose [No Pain, No Brain Gain](https://www.fastcompany.com/40560075/no-pain-no-brain-gain-why-learning-demands-a-little-discomfort) turned up when i checked whether this title was taken. Close!)
