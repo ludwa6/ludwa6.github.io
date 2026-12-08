@@ -4,6 +4,7 @@ author: "Walt Ludwick"
 pubDate: "Tue, 01 Dec 2026 12:00:00 GMT"
 description: "The struggle we're so keen to automate away is the very thing that makes us grow: Michael Feathers on re-skilling in the age of AI."
 urlPrev: "https://ludwa6.github.io/the-virtue-of-less-privilege.md"
+urlNext: "https://ludwa6.github.io/notion-to-grist.md"
 feeds:
   - url: "https://ludwa6.github.io/rss.xml"
     title: "Walt Ludwick"

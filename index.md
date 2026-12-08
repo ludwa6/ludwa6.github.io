@@ -13,6 +13,7 @@ This is a test of the dual-mode (MarkdownWeb :: WorldWideWeb) publishing system;
 
 ## Posts
 
+* 2026-12-08: [Backup Notion db (proprietary) to Grist (FOSS)](notion-to-grist.md)
 * 2026-12-01: [No Pain, No Brain](no-pain-no-brain.md)
 * 2026-11-29: [The virtue of Less Privilege](the-virtue-of-less-privilege.md)
 * 2026-11-29: [MacOm — an Old MacBook Reborn as a Linux Learning Bench](macom-linux-learning-bench.md)
