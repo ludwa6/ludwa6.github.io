@@ -45,7 +45,6 @@
 		<outline text="ReFarmer.blog" title="ReFarmer.blog" type="rss" xmlUrl="https://refarmer.blog/feed/" htmlUrl="https://refarmer.blog/"/>
 		<outline text="resilience" title="resilience" type="rss" xmlUrl="https://www.resilience.org/feed/" htmlUrl="https://www.resilience.org/"/>
 		<outline text="rss.chat: all posts" title="rss.chat: all posts" type="rss" xmlUrl="https://rss.chat/users/rss.xml" htmlUrl="http://rss.chat/"/>
-		<outline text="rssCloud lab feed (MacMini)" title="rssCloud lab feed (MacMini)" type="rss" xmlUrl="https://mudvalleyinstitutes-mac-mini.tailb0b9f5.ts.net:10000/lab/feed.xml" htmlUrl="https://mudvalleyinstitutes-mac-mini.tailb0b9f5.ts.net:10000/lab/"/>
 		<outline text="SCOTUSblog" title="SCOTUSblog" type="rss" xmlUrl="https://www.scotusblog.com/feed/" htmlUrl="https://www.scotusblog.com/"/>
 		<outline text="Scripting News" title="Scripting News" type="rss" xmlUrl="http://scripting.com/rss.xml" htmlUrl="http://scripting.com/"/>
 		<outline text="The Adventures of Accordion Guy in the 21st Century" title="The Adventures of Accordion Guy in the 21st Century" type="rss" xmlUrl="https://www.joeydevilla.com/feed/" htmlUrl="https://www.joeydevilla.com/"/>
