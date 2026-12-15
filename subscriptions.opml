@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+	<head>
+		<title>Walt Ludwick — subscriptions</title>
+		<dateCreated>Tue, 15 Dec 2026 16:38:38 GMT</dateCreated>
+		<ownerName>Walt Ludwick</ownerName>
+		<docs>https://opml.org/spec2.opml</docs>
+	</head>
+	<body>
+		<outline text="Andrew Shell's Weblog" title="Andrew Shell's Weblog" type="rss" xmlUrl="https://andrewshell.org/feed/" htmlUrl="https://andrewshell.org/"/>
+		<outline text="Ars Technica" title="Ars Technica" type="rss" xmlUrl="https://arstechnica.com/feed/" htmlUrl="https://arstechnica.com/"/>
+		<outline text="Axios" title="Axios" type="rss" xmlUrl="http://scripting.com/publicfolder/feedland/feeds/axios.xml" htmlUrl="https://www.axios.com/top/"/>
+		<outline text="Barlavento.eco" title="Barlavento.eco" type="rss" xmlUrl="https://barlavento.eco/pt/feed/" htmlUrl="https://barlavento.eco/pt"/>
+		<outline text="Barlavento.eco" title="Barlavento.eco" type="rss" xmlUrl="https://barlavento.eco/en/feed/" htmlUrl="https://barlavento.eco/en"/>
+		<outline text="Berkeleyside" title="Berkeleyside" type="rss" xmlUrl="https://www.berkeleyside.org/feed" htmlUrl="https://www.berkeleyside.org/"/>
+		<outline text="Cory Doctorow" title="Cory Doctorow" type="rss" xmlUrl="https://mamot.fr/@pluralistic.rss" htmlUrl="https://mamot.fr/@pluralistic"/>
+		<outline text="Daring Fireball" title="Daring Fireball" type="rss" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/"/>
+		<outline text="Dave Winer" title="Dave Winer" type="rss" xmlUrl="https://rss.chat/users/dave/rss.xml" htmlUrl="http://scripting.com/"/>
+		<outline text="David Walsh Blog" title="David Walsh Blog" type="rss" xmlUrl="http://feeds2.feedburner.com/Bludice" htmlUrl="https://davidwalsh.name/"/>
+		<outline text="demo.rss.chat: all posts" title="demo.rss.chat: all posts" type="rss" xmlUrl="https://demo.rss.network/rss.xml" htmlUrl="http://demo.rss.chat/"/>
+		<outline text="doctorow" title="doctorow" type="rss" xmlUrl="https://mamot.fr/@doctorow.rss" htmlUrl="https://mamot.fr/@doctorow"/>
+		<outline text="Evonomics" title="Evonomics" type="rss" xmlUrl="https://evonomics.com/feed/" htmlUrl="https://evonomics.com/"/>
+		<outline text="FeedLand likes for all users" title="FeedLand likes for all users" type="rss" xmlUrl="http://data.feedland.org/likes/all.xml" htmlUrl="http://feedland.org/?likes"/>
+		<outline text="General Discussion" title="General Discussion" type="rss" xmlUrl="https://activitypub.space/category/2.rss" htmlUrl="https://activitypub.space/category/2"/>
+		<outline text="Getting-started help for non-technical members?" title="Getting-started help for non-technical members?" type="rss" xmlUrl="https://community.nodebb.org/topic/19505.rss" htmlUrl="https://community.nodebb.org/topic/19505/getting-started-help-for-non-technical-members"/>
+		<outline text="Global Voices" title="Global Voices" type="rss" xmlUrl="https://globalvoices.org/feed/" htmlUrl="https://globalvoices.org/"/>
+		<outline text="inessential.com" title="inessential.com" type="rss" xmlUrl="http://inessential.com/xml/rss.xml" htmlUrl="https://inessential.com/"/>
+		<outline text="InfoWorld" title="InfoWorld" type="rss" xmlUrl="https://www.infoworld.com/feed/" htmlUrl="https://www.infoworld.com"/>
+		<outline text="Jon Udell" title="Jon Udell" type="rss" xmlUrl="https://blog.jonudell.net/feed/" htmlUrl="https://blog.jonudell.net/"/>
+		<outline text="Marco.org" title="Marco.org" type="rss" xmlUrl="https://marco.org/rss" htmlUrl="https://marco.org/"/>
+		<outline text="Matt Mullenweg" title="Matt Mullenweg" type="rss" xmlUrl="https://ma.tt/feed/" htmlUrl="https://ma.tt/"/>
+		<outline text="Matthias Pfefferle" title="Matthias Pfefferle" type="rss" xmlUrl="https://mastodon.social/@pfefferle.rss" htmlUrl="https://mastodon.social/@pfefferle"/>
+		<outline text="memeorandum" title="memeorandum" type="rss" xmlUrl="https://www.memeorandum.com/feed.xml" htmlUrl="https://www.memeorandum.com/"/>
+		<outline text="Memex 1.1" title="Memex 1.1" type="rss" xmlUrl="https://memex.naughtons.org/feed/" htmlUrl="https://memex.naughtons.org/"/>
+		<outline text="Mud Valley Foundation" title="Mud Valley Foundation" type="rss" xmlUrl="https://mudvalley.org/feed/" htmlUrl="https://mudvalley.org/"/>
+		<outline text="Nate Hagens" title="Nate Hagens" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWJOjGOpN8oSVr_OoJLzk9g" htmlUrl="https://www.youtube.com/channel/UCWJOjGOpN8oSVr_OoJLzk9g"/>
+		<outline text="Nautilus" title="Nautilus" type="rss" xmlUrl="https://nautil.us/feed" htmlUrl="https://nautil.us/"/>
+		<outline text="notizBlog" title="notizBlog" type="rss" xmlUrl="https://notiz.blog/feed/" htmlUrl="https://notiz.blog/"/>
+		<outline text="On my Om" title="On my Om" type="rss" xmlUrl="http://om.co/feed/" htmlUrl="https://om.co/"/>
+		<outline text="Pluralistic: Daily links from Cory Doctorow" title="Pluralistic: Daily links from Cory Doctorow" type="rss" xmlUrl="https://pluralistic.net/feed/" htmlUrl="https://pluralistic.net/"/>
+		<outline text="Political Wire" title="Political Wire" type="rss" xmlUrl="https://politicalwire.com/feed/" htmlUrl="https://politicalwire.com/"/>
+		<outline text="POLITICO" title="POLITICO" type="rss" xmlUrl="https://www.politico.eu/feed/" htmlUrl="https://www.politico.eu/"/>
+		<outline text="PressThink" title="PressThink" type="rss" xmlUrl="https://pressthink.org/feed/" htmlUrl="https://pressthink.org/"/>
+		<outline text="ReadBeanIceCream Blog" title="ReadBeanIceCream Blog" type="rss" xmlUrl="https://readbeanicecream.codeberg.page/feed_rss_created.xml" htmlUrl="https://readbeanicecream.codeberg.page/"/>
+		<outline text="ReFarmer.blog" title="ReFarmer.blog" type="rss" xmlUrl="https://refarmer.blog/feed/" htmlUrl="https://refarmer.blog/"/>
+		<outline text="resilience" title="resilience" type="rss" xmlUrl="https://www.resilience.org/feed/" htmlUrl="https://www.resilience.org/"/>
+		<outline text="rss.chat: all posts" title="rss.chat: all posts" type="rss" xmlUrl="https://rss.chat/users/rss.xml" htmlUrl="http://rss.chat/"/>
+		<outline text="rssCloud lab feed (MacMini)" title="rssCloud lab feed (MacMini)" type="rss" xmlUrl="https://mudvalleyinstitutes-mac-mini.tailb0b9f5.ts.net:10000/lab/feed.xml" htmlUrl="https://mudvalleyinstitutes-mac-mini.tailb0b9f5.ts.net:10000/lab/"/>
+		<outline text="SCOTUSblog" title="SCOTUSblog" type="rss" xmlUrl="https://www.scotusblog.com/feed/" htmlUrl="https://www.scotusblog.com/"/>
+		<outline text="Scripting News" title="Scripting News" type="rss" xmlUrl="http://scripting.com/rss.xml" htmlUrl="http://scripting.com/"/>
+		<outline text="The Adventures of Accordion Guy in the 21st Century" title="The Adventures of Accordion Guy in the 21st Century" type="rss" xmlUrl="https://www.joeydevilla.com/feed/" htmlUrl="https://www.joeydevilla.com/"/>
+		<outline text="The Conversation – Articles (GLOBAL)" title="The Conversation – Articles (GLOBAL)" type="rss" xmlUrl="https://theconversation.com/global/articles.atom" htmlUrl="https://theconversation.com/"/>
+		<outline text="the Regrarian chronicles" title="the Regrarian chronicles" type="rss" xmlUrl="https://regrarian.wordpress.com/feed/" htmlUrl="https://regrarian.wordpress.com/"/>
+		<outline text="The Verge" title="The Verge" type="rss" xmlUrl="https://www.theverge.com/rss/index.xml" htmlUrl="https://www.theverge.com/"/>
+		<outline text="Topics by julian" title="Topics by julian" type="rss" xmlUrl="https://community.nodebb.org/user/julian/topics.rss" htmlUrl="https://community.nodebb.org/user/julian/topics"/>
+		<outline text="True Tiger Recordings" title="True Tiger Recordings" type="rss" xmlUrl="http://feeds.feedburner.com/feed" htmlUrl="http://truetigerrecordings.blogspot.com/"/>
+		<outline text="Vale da Lama" title="Vale da Lama" type="rss" xmlUrl="https://www.valedalama.net/feed/" htmlUrl="https://www.valedalama.net/"/>
+		<outline text="Walt Ludwick" title="Walt Ludwick" type="rss" xmlUrl="https://ludwa6.github.io/rss.xml" htmlUrl="https://ludwa6.github.io/"/>
+		<outline text="waltvdl on rss.network" title="waltvdl on rss.network" type="rss" xmlUrl="https://demo.rss.network/waltvdl/rss.xml" htmlUrl="http://demo.rss.chat/"/>
+		<outline text="WordPress News" title="WordPress News" type="rss" xmlUrl="https://wordpress.org/news/feed/" htmlUrl="https://wordpress.org/news"/>
+	</body>
+</opml>
