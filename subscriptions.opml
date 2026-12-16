@@ -2,7 +2,7 @@
 <opml version="2.0">
 	<head>
 		<title>Walt Ludwick — subscriptions</title>
-		<dateModified>Wed, 16 Dec 2026 16:52:06 GMT</dateModified>
+		<dateModified>Wed, 16 Dec 2026 17:02:02 GMT</dateModified>
 		<ownerName>Walt Ludwick</ownerName>
 		<docs>https://opml.org/spec2.opml</docs>
 	</head>
@@ -13,6 +13,7 @@
 		<outline text="Barlavento.eco" title="Barlavento.eco" type="rss" xmlUrl="https://barlavento.eco/pt/feed/" htmlUrl="https://barlavento.eco/pt"/>
 		<outline text="Barlavento.eco" title="Barlavento.eco" type="rss" xmlUrl="https://barlavento.eco/en/feed/" htmlUrl="https://barlavento.eco/en"/>
 		<outline text="Berkeleyside" title="Berkeleyside" type="rss" xmlUrl="https://www.berkeleyside.org/feed" htmlUrl="https://www.berkeleyside.org/"/>
+		<outline text="Contrary Brin" title="Contrary Brin" type="rss" xmlUrl="https://davidbrin.blogspot.com/feeds/posts/default"/>
 		<outline text="Cory Doctorow" title="Cory Doctorow" type="rss" xmlUrl="https://mamot.fr/@pluralistic.rss" htmlUrl="https://mamot.fr/@pluralistic"/>
 		<outline text="Daring Fireball" title="Daring Fireball" type="rss" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/"/>
 		<outline text="Dave Winer" title="Dave Winer" type="rss" xmlUrl="https://rss.chat/users/dave/rss.xml" htmlUrl="http://scripting.com/"/>
