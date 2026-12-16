@@ -2,14 +2,14 @@
 <opml version="2.0">
 	<head>
 		<title>Walt Ludwick — subscriptions</title>
-		<dateCreated>Tue, 15 Dec 2026 16:38:38 GMT</dateCreated>
+		<dateModified>Wed, 16 Dec 2026 16:52:06 GMT</dateModified>
 		<ownerName>Walt Ludwick</ownerName>
 		<docs>https://opml.org/spec2.opml</docs>
 	</head>
 	<body>
 		<outline text="Andrew Shell's Weblog" title="Andrew Shell's Weblog" type="rss" xmlUrl="https://andrewshell.org/feed/" htmlUrl="https://andrewshell.org/"/>
 		<outline text="Ars Technica" title="Ars Technica" type="rss" xmlUrl="https://arstechnica.com/feed/" htmlUrl="https://arstechnica.com/"/>
-		<outline text="Axios" title="Axios" type="rss" xmlUrl="http://scripting.com/publicfolder/feedland/feeds/axios.xml" htmlUrl="https://www.axios.com/top/"/>
+		<outline text="Axios" title="Axios" type="rss" xmlUrl="https://api.axios.com/feed/" htmlUrl="https://www.axios.com/top/"/>
 		<outline text="Barlavento.eco" title="Barlavento.eco" type="rss" xmlUrl="https://barlavento.eco/pt/feed/" htmlUrl="https://barlavento.eco/pt"/>
 		<outline text="Barlavento.eco" title="Barlavento.eco" type="rss" xmlUrl="https://barlavento.eco/en/feed/" htmlUrl="https://barlavento.eco/en"/>
 		<outline text="Berkeleyside" title="Berkeleyside" type="rss" xmlUrl="https://www.berkeleyside.org/feed" htmlUrl="https://www.berkeleyside.org/"/>
