@@ -4,6 +4,7 @@ author: "Walt Ludwick"
 pubDate: "Tue, 08 Dec 2026 12:00:00 GMT"
 description: "A weekly owned backup of our Notion application records, restorable as a working FOSS Grist app"
 urlPrev: "https://ludwa6.github.io/no-pain-no-brain.md"
+urlNext: "https://ludwa6.github.io/praline-markdown-web.md"
 feeds:
   - url: "https://ludwa6.github.io/rss.xml"
     title: "Walt Ludwick"

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praline — WordPress Joins the Markdown Web</title>
+<meta name="description" content="Jonathan Desrosiers&#x27; Praline plugin lets any WordPress site serve its posts as Markdown for Dave Winer&#x27;s BonBon browser. Notes on the WP Tavern interview, and why this blog already speaks Markdown.">
+<meta name="author" content="Walt Ludwick">
+<link rel="alternate" type="text/markdown" href="praline-markdown-web.md">
+<link rel="alternate" type="application/activity+json" href="https://fed.brid.gy/r/https://ludwa6.github.io/praline-markdown-web.html">
+<link rel="alternate" type="application/rss+xml" title="Walt Ludwick" href="https://ludwa6.github.io/rss.xml">
+<link rel="stylesheet" href="https://ludwa6.github.io/style.css">
+</head>
+<body>
+<header><a href="https://ludwa6.github.io/">Walt Ludwick</a></header>
+<main>
+<article class="h-entry">
+<h1 class="p-name">Praline: WordPress Joins the Markdown Web</h1>
+<p class="byline"><a class="p-author h-card" href="https://ludwa6.github.io/">Walt Ludwick</a> · <a class="u-url" href="https://ludwa6.github.io/praline-markdown-web.html"><time class="dt-published" datetime="2026-12-24T12:00:00+00:00">24 December 2026</time></a></p>
+<div class="e-content">
+<p><em>A new plugin lets any WordPress site serve its posts as Markdown, for Dave Winer's BonBon browser</em></p>
+<p>Just listened to the WP Tavern Jukebox podcast, <a href="https://wptavern.com/podcast/247-jonathan-desrosiers-and-dave-winer-on-reclaiming-the-writers-web-wordpress-and-the-markdown-revolution/">episode #247</a>, in which Nathan Wrigley talks with Jonathan Desrosiers and Dave Winer about "Reclaiming the Writer's Web". The occasion is Jonathan's new plugin, <a href="https://github.com/desrosj/praline">Praline</a>, and the "web of Markdown" that Dave has been championing with his <a href="https://github.com/scripting/bonBon">BonBon</a> browser.</p>
+<p>The idea, if i understand it right: the web started as a simple way to share text, and Markdown is about the simplest way there is to write text with a bit of structure. So let writers publish Markdown, let readers fetch it, and let the reader decide how it looks. It shouldn't matter whether you wrote it in WordPress, a text editor or something else. BonBon is the reader; it asks a site "have you got this in Markdown?" and shows what comes back.</p>
+<p>Praline is the WordPress half of that deal. You activate it and carry on writing exactly as before. When BonBon asks for a post, Praline sends it to a <code>.md</code> version of the same post; an ordinary browser still gets the usual HTML. It adds the extras BonBon knows what to do with, too: date, description and featured image up top, ◀ ▶ arrows from one post to the next, a table of contents for the whole site, and search. Jonathan was clear that he built it as middleware, not as a new way to write: the WordPress editor already takes Markdown, if you paste it in. And Dave points out a second road that needs no plugin at all: his <a href="https://source.scripting.com/">source namespace</a> lets a site carry the Markdown text right inside its RSS feed, which BonBon can subscribe to.</p>
+<p>What i like most is the attitude: "Have it your way," i would say (with apologies to Burger King :-). As Jonathan put it, WordPress doesn't have to add support for this; that's the beauty of plugins: whoever it resonates with can opt in, whether that's 50 sites or 10 million.</p>
+<p>Naturally i wondered about my own blogs. This one, as it happens, is on the Markdown web already. I write every post as Markdown in my notes, and a little script of mine publishes each one twice, as <code>.html</code> for browsers and as <code>.md</code> for anything that wants the text itself (for this post, just swap the <code>.html</code> at the end of the address for <code>.md</code>). The Markdown you get is the very text i wrote, not a translation of the web page.</p>
+<p>That's one small difference with Praline, by the way, and it's no criticism: Praline makes its Markdown from the published HTML, because that's what a WordPress site has. For the millions of people writing in WordPress, it's exactly the right trick.</p>
+<p>My farming blog, <a href="https://refarmer.blog">ReFarmer.blog</a>, is on WordPress.com, so of course i looked into installing Praline there.... But it's on a plan that doesn't allow plugins, and i can't justify an upgrade just for this. Not yet, anyway; BonBon's readership is still small, as Dave himself says. But if it grows the way he hopes, i'd like my farm writing to be readable there too.</p>
+<p>Meanwhile, hats off to Jonathan for building it, and to Dave for keeping at the open web all these years. Looking forward to seeing who turns up on the Markdown web next!</p>
+</div>
+<a class="u-bridgy-fed" href="https://fed.brid.gy/" hidden="from-humans"></a>
+</article>
+<nav class="arrows"><a href="notion-to-grist.html">← Backup Notion db (proprietary) to Grist (FOSS)</a><span></span></nav>
+</main>
+<footer>Also in Markdown: <a href="praline-markdown-web.md">praline-markdown-web.md</a> (best read in <a href="https://github.com/scripting/bonBon">BonBon</a>) · <a href="https://ludwa6.github.io/rss.xml">feed</a></footer>
+</body>
+</html>
